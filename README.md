@@ -1,1 +1,1 @@
-# CPU-Scheduling-Algorithms
+# Deadlock Detection & Prevention Simulator (C++)
